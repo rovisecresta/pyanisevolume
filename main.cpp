@@ -30,18 +30,34 @@ void divisor_count() {
     (void)count;
 }
 
+void count_vowels() {
+    std::string text = "prism bridge";
+    int vowels = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        char ch = text[i];
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
+    }
+    (void)vowels;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int frost_maple();
-extern "C" void clever_willow();
-extern "C" void gentle_vale();
-extern "C" void vivid_thorn();
+extern "C" void ivory_kite();
+extern "C" void noble_prism();
 
 int main() {
     triangular_number();
     count_multiples();
     text_length();
     divisor_count();
-    clever_willow();
-    gentle_vale();
-    vivid_thorn();
+    count_vowels();
+    count_down();
+    ivory_kite();
+    noble_prism();
     return frost_maple();
 }
